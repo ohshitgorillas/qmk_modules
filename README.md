@@ -42,3 +42,9 @@ More information is in the [SpongeMock repository](https://github.com/ohshitgori
 Break bad habits and train your muscle memory. `BadKeys` helps you avoid using certain keys or key combinations by emitting an audible alert whenever you press them. It's a great tool for weaning yourself off inefficient keys (like the arrow keys) and reinforcing better habits.
 
 More information is in the [BadKeys README](badkeys/README.md).
+
+### Callum Mods
+
+One-shot modifiers with no timers, after Callum Oakley's design. Tap one and it applies to the next key; hold one and it is a plain modifier; tap one again to cancel it. Cmd and Ctrl follow a Ctrl/GUI swap, and the keys include a one-shot Hyper.
+
+More information is in the [Callum Mods README](callum_mods/README.md).
