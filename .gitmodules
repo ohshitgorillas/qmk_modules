@@ -4,3 +4,6 @@
 [submodule "xcase"]
 	path = xcase
 	url = https://github.com/ohshitgorillas/qmk-xcase.git
+[submodule "callum_mods"]
+	path = callum_mods
+	url = https://github.com/ohshitgorillas/qmk-callummods.git

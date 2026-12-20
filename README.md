@@ -47,4 +47,4 @@ More information is in the [BadKeys README](badkeys/README.md).
 
 One-shot modifiers with no timers, after Callum Oakley's design. Tap one and it applies to the next key; hold one and it is a plain modifier; tap one again to cancel it. Cmd and Ctrl follow a Ctrl/GUI swap, and the keys include a one-shot Hyper.
 
-More information is in the [Callum Mods README](callum_mods/README.md).
+More information is in the [Callum Mods repository](https://github.com/ohshitgorillas/qmk-callummods).
