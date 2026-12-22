@@ -7,3 +7,6 @@
 [submodule "callum_mods"]
 	path = callum_mods
 	url = https://github.com/ohshitgorillas/qmk-callummods.git
+[submodule "gorilla_layers"]
+	path = gorilla_layers
+	url = https://github.com/ohshitgorillas/qmk-gorilla-layers.git

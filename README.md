@@ -48,3 +48,9 @@ More information is in the [BadKeys README](badkeys/README.md).
 One-shot modifiers with no timers, after Callum Oakley's design. Tap one and it applies to the next key; hold one and it is a plain modifier; tap one again to cancel it. Cmd and Ctrl follow a Ctrl/GUI swap, and the keys include a one-shot Hyper.
 
 More information is in the [Callum Mods repository](https://github.com/ohshitgorillas/qmk-callummods).
+
+### Gorilla Layers
+
+Lock a layer on, and its key flips back to the base layer while you hold it. Tap `GL_LOCK`, then a layer key, and the layer stays on; hold that layer's key and the base layer is back until you let go; tap `GL_LOCK` again to unlock. No timing involved.
+
+More information is in the [Gorilla Layers repository](https://github.com/ohshitgorillas/qmk-gorilla-layers).
