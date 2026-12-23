@@ -10,3 +10,6 @@
 [submodule "gorilla_layers"]
 	path = gorilla_layers
 	url = https://github.com/ohshitgorillas/qmk-gorilla-layers.git
+[submodule "caps_message"]
+	path = caps_message
+	url = https://github.com/ohshitgorillas/qmk-caps-message.git
