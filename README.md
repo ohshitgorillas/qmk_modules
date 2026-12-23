@@ -51,7 +51,7 @@ More information is in the [Callum Mods repository](https://github.com/ohshitgor
 
 ### Gorilla Layers
 
-Lock a layer on, and its key flips back to the base layer while you hold it. Tap `GL_LOCK`, then a layer key, and the layer stays on; hold that layer's key and the base layer is back until you let go; tap `GL_LOCK` again to unlock. No timing involved.
+Lock a layer on, as QMK's Layer Lock does, and its key flips back to the base layer while you hold it. Hold a layer and tap `GL_LOCK`, and the layer stays on; hold that layer's key and the base layer is back until you let go; tap `GL_LOCK` again to unlock. No timing involved.
 
 More information is in the [Gorilla Layers repository](https://github.com/ohshitgorillas/qmk-gorilla-layers).
 
