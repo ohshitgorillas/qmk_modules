@@ -24,7 +24,7 @@ A module for replacing spaces with arbitrary delimiters as you type, making it i
 - `enter_long_variable_names_in_snake_case`
 - `orEvenCamelCase`
 - `and-kebab-case-too`
-- `or/even/use/arbitrary/delimiters/like/slashes`
+- `or/obnoxiously/long/file/paths`
 - `youacanaevenareplaceaspacesawithaletters`
 - `or—em—dashes—for—extra—long—kebab—case`
 - `capsLOCKcanEVENbeYOURdelimiter`
