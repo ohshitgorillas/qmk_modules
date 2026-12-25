@@ -26,6 +26,8 @@ A module for replacing spaces with arbitrary delimiters as you type, making it i
 - `and-kebab-case-too`
 - `or/even/use/arbitrary/delimiters/like/slashes`
 - `youacanaevenareplaceaspacesawithaletters`
+- `or—em—dashes—for—extra—long—kebab—case`
+- `capsLOCKcanEVENbeYOURdelimiter`
 
 For more details, see the [xcase repository](https://github.com/ohshitgorillas/qmk-xcase).
 
