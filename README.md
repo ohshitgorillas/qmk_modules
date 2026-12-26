@@ -37,7 +37,7 @@ a mODuLe wHiCh rAnDoMlY caPiTaLiZeS leTtErS aS yOu tYpE lIkE iN thE spONgeBob mO
 
 Perfect for when you need to make a point, sarcastically.
 
-More information is in the [SpongeMock repository](https://github.com/ohshitgorillas/spongemock).
+More information is in the [SpongeMock repository](https://github.com/ohshitgorillas/qmk-spongemock).
 
 ### BadKeys
 
